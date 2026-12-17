@@ -16,7 +16,7 @@ export function ThemeToggle() {
     setTheme(next);
     document.documentElement.setAttribute("data-theme", next);
     try {
-      window.localStorage.setItem("df_theme", next);
+      window.localStorage.setItem("gu_theme", next);
     } catch {
       // ignore
     }
