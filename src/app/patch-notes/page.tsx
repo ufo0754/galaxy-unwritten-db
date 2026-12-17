@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import { ExternalLink } from "lucide-react";
@@ -5,13 +7,17 @@ import { ExternalLink } from "lucide-react";
 export const metadata = pageMetadata("/patch-notes", {
   title: "Galaxy Unwritten Patch Notes & Early Access Launch (Dec 18, 2026)",
   description:
-    "Track Galaxy Unwritten (Steam App 5489350) December 18, 2026 Early Access launch updates and official Developer Diaries #04–#07 with direct Steam News & SteamDB links.",
+    "Track Galaxy Unwritten (Steam App 5489350) December 18, 2026 Early Access launch updates and official Developer Diaries #01–#07 with direct Steam News & SteamDB links.",
 });
 
 const FAQS = [
   {
     q: "Where do official Galaxy Unwritten Early Access patches download?",
-    a: "All official Early Access updates from Exopoint Initiative download automatically through the Steam client. Use the official Steam News and SteamDB links below to verify patch numbers.",
+    a: "Use the Steam client to check for game updates. Look for a numbered release in the developer news before treating a diary as a live patch.",
+  },
+  {
+    q: "Which developer diary explains my starting ship?",
+    a: "Diary #03 compares the four starting ships and Enlist mode. Diary #04 follows a Freelancer salvaging a wreck and a Miner comparing station prices.",
   },
 ];
 
@@ -22,18 +28,21 @@ const JSON_LD = {
 };
 
 const DIARIES = [
-  { date: "Dec 18, 2026", title: "Steam Early Access Launch", note: "Scheduled Early Access release on Steam PC (App ID 5489350)." },
-  { date: "Dec 17, 2026", title: "Developer Diary #07 — From 3D Model to First Flight", note: "Showcased GU Modder visual 3D ship importing and flight setup." },
-  { date: "Dec 16, 2026", title: "Developer Diary #06 — From Prisoner to Captain", note: "Detailed boarding, progression, and ship capture mechanics." },
-  { date: "Dec 16, 2026", title: "Developer Diary #05 — From Recruit to Admiral", note: "Covered Enlist Mode promotions, wingman orders, and the Admiral Tab." },
-  { date: "Dec 15, 2026", title: "Developer Diary #04 — Choose Your Path", note: "Introduced the opening sandbox careers (Freelancer, Miner, Trader, Pirate)." },
+  { source: "https://store.steampowered.com/app/5489350/", date: "Dec 18, 2026", title: "Steam Early Access (scheduled)", note: "Scheduled Early Access release on Steam PC (App ID 5489350)." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975363", date: "Dec 17, 2026", title: "Developer Diary #07 — From 3D Model to First Flight", note: "Showcased GU Modder visual 3D ship importing and flight setup." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/684147707010351322", date: "Dec 16, 2026", title: "Developer Diary #06 — From Prisoner to Captain", note: "Detailed boarding, progression, and ship capture mechanics." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/684147707010351111", date: "Dec 16, 2026", title: "Developer Diary #05 — From Recruit to Admiral", note: "Covered Enlist Mode promotions, wingman orders, and the Admiral Tab." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/699909759597283167", date: "Dec 14, 2026", title: "Developer Diary #04 — Choose Your Path", note: "Shows how to salvage a wreck and compare prices before selling ore." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/703286737531571553", date: "Dec 8, 2026", title: "Developer Diary #03 — Your First Ship", note: "Compares starting ships, Enlist mode and custom scenarios." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/703286737531569020", date: "Dec 3, 2026", title: "Developer Diary #02 — Boarding & Crew", note: "Shows how to choose a boarding party while keeping ships operational." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/703286102818031462", date: "Nov 29, 2026", title: "Developer Diary #01 — The Faction Fleets", note: "Introduces the five human fleets and the four external forces." },
 ];
 
 export default function PatchNotesPage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#f43f5e]">Steam App ID 5489350 · Exopoint Initiative</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
@@ -41,11 +50,13 @@ export default function PatchNotesPage() {
         </h1>
       </div>
 
+      <GuideContext path="/patch-notes" />
+
       <section className="space-y-3">
         {DIARIES.map((d) => (
           <article key={d.title} className="rounded-[22px] border p-5 space-y-1.5" style={cardStyle}>
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2 className="text-sm font-semibold sm:text-base" style={{ color: "var(--ap-text)" }}>{d.title}</h2>
+              <h2 className="text-sm font-semibold sm:text-base" style={{ color: "var(--ap-text)" }}><a className="underline underline-offset-4" href={d.source}>{d.title}</a></h2>
               <span className="text-xs" style={{ color: "var(--ap-muted)" }}>{d.date}</span>
             </div>
             <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>{d.note}</p>
@@ -61,6 +72,13 @@ export default function PatchNotesPage() {
           SteamDB Patch History <ExternalLink className="h-3.5 w-3.5" />
         </a>
       </div>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>
+        <Link className="underline underline-offset-2" href="/enlist-admiral">Enlist mode</Link>
+        <Link className="underline underline-offset-2" href="/gu-modder">GU Modder</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

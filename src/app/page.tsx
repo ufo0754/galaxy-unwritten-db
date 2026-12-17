@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import Link from "next/link";
 import { Shield, Crown, Factory, Boxes, Monitor, Wrench } from "lucide-react";
 import { CareerPlanner } from "@/components/CareerPlanner";
@@ -17,6 +18,10 @@ const HOME_FAQS = [
     q: "Does Galaxy Unwritten support mods?",
     a: "Yes. It includes a built-in visual modding editor called GU Modder that lets players import .glb 3D ship models, map engines/turrets, generate damage zones, and tweak station modules or factions without deep coding.",
   },
+  {
+    q: "Which Galaxy Unwritten starts give me my own ship?",
+    a: "Trader starts with a light freighter, Miner with a mining ship, Freelancer with a multirole fighter and Pirate with a heavy fighter. Enlisted pilots use ships from their faction instead.",
+  },
 ];
 
 const HOME_FAQ_ENTITY = HOME_FAQS.map((f) => ({
@@ -29,9 +34,12 @@ const JSON_LD = [
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
+    "@id": SITE_CONFIG.url + "/#tool",
+    isPartOf: { "@id": SITE_CONFIG.url + "/#website" },
+    publisher: { "@id": SITE_CONFIG.url + "/#organization" },
     name: SITE_CONFIG.fullName,
     url: SITE_CONFIG.url,
-    applicationCategory: "GameApplication",
+    applicationCategory: "UtilitiesApplication",
     operatingSystem: "Any (Web Browser)",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     description: SITE_CONFIG.description,
@@ -55,7 +63,7 @@ const ICON_TILES = [
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 space-y-10">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
 
       {/* Icon-First Minimal Hero */}
       <section className="space-y-3 text-center">
@@ -97,6 +105,8 @@ export default function HomePage() {
       </section>
 
       <CareerPlanner />
+
+      <GuideContext path="/" />
 
       <GuideFaq questions={HOME_FAQ_ENTITY} />
     </div>

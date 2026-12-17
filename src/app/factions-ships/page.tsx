@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -30,13 +31,15 @@ export default function FactionsShipsPage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#38bdf8]">5 Human Powers · 4 External Forces</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Galaxy Unwritten Factions &amp; Ships Guide
         </h1>
       </div>
+
+      <GuideContext path="/factions-ships" />
 
       <div className="grid gap-4 md:grid-cols-2">
         <section className="rounded-[22px] border p-6 space-y-2.5" style={cardStyle}>
@@ -70,6 +73,12 @@ export default function FactionsShipsPage() {
       <Link href="/enlist-admiral" className="inline-flex items-center gap-1.5 rounded-full bg-[#38bdf8] px-5 py-2.5 text-xs font-bold text-black hover:opacity-90">
         Enlist Mode &amp; Admiral Fleet Command <ArrowRight className="h-3.5 w-3.5" />
       </Link>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/factories-trading">Factories & trading</Link>
+        <Link className="underline underline-offset-2" href="/gu-modder">GU Modder</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

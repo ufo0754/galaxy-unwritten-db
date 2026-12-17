@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -14,6 +15,10 @@ const FAQS = [
     q: "What is Enlist Mode in Galaxy Unwritten?",
     a: "Enlist Mode lets you sign up directly with a faction as a low-ranking recruit in a borrowed light fighter, earn promotions to larger warships, issue wingman tactical rules (like retreating at 50% hull), and eventually unlock the Admiral Tab to move whole fleets and declare wars.",
   },
+  {
+    q: "How do I find a ship as a Recruit?",
+    a: "Select a sector on the map and use Find Ships. Recruits can fly ultralight and light fighters. Taking a faction mission can also match you with an eligible ship.",
+  },
 ];
 
 const JSON_LD = {
@@ -26,13 +31,15 @@ export default function EnlistAdmiralPage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#f59e0b]">Developer Diary #05 · Recruit to Admiral</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Enlist Mode &amp; Admiral Fleet Command
         </h1>
       </div>
+
+      <GuideContext path="/enlist-admiral" />
 
       <section className="rounded-[22px] border p-6 space-y-3" style={cardStyle}>
         <div className="flex items-center gap-2">
@@ -50,6 +57,12 @@ export default function EnlistAdmiralPage() {
       <Link href="/factories-trading" className="inline-flex items-center gap-1.5 rounded-full bg-[#38bdf8] px-5 py-2.5 text-xs font-bold text-black hover:opacity-90">
         Modular Factories, Trading &amp; Boarding <ArrowRight className="h-3.5 w-3.5" />
       </Link>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>
+        <Link className="underline underline-offset-2" href="/patch-notes">Release & diaries</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

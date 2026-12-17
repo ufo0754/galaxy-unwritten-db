@@ -32,7 +32,7 @@ const ROLES = [
     ship: "Light Freighter",
     focus: "Station price-sheet arbitrage, shortage runs, and automated freight logistics.",
     steps: [
-      "Prioritize a faction Trading License immediately to compare prices across sectors.",
+      "Prioritize a faction Trading License immediately to compare prices at that faction’s stations.",
       "Assign escort fighters before running high-value cargo through contested lanes.",
       "Link modular station factories to supply your own trade routes.",
     ],
@@ -51,7 +51,7 @@ const ROLES = [
   {
     id: "enlist",
     label: "Enlist Mode",
-    ship: "Borrowed Faction Light Fighter",
+    ship: "Faction ultralight or light fighter",
     focus: "Start as a faction recruit, earn promotions, command wingmen, and unlock the Admiral Tab.",
     steps: [
       "Fly faction assignments to climb ranks and unlock larger warship classes.",
@@ -89,7 +89,7 @@ export function CareerPlanner() {
           </h2>
         </div>
         <span className="text-[11px] font-medium" style={{ color: "var(--ap-muted)" }}>
-          EA Launch Dec 18, 2026
+          EA target · Dec 18, 2026
         </span>
       </div>
 

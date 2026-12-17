@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -18,6 +19,10 @@ const FAQS = [
     q: "What do I need before boarding and capturing an enemy ship?",
     a: "Disable the target instead of destroying it, launch boarding pods backed by trained crew or combat robots for room-to-room combat, and make sure you have enough spare crew to fly both your original ship and your newly captured vessel.",
   },
+  {
+    q: "Can I board a ship without emptying my own crew stations?",
+    a: "Review the boarding team before sending it. Keep enough people on duty to operate your ships. The second developer diary shows a transport sending combat robots while its five crew stay aboard.",
+  },
 ];
 
 const JSON_LD = {
@@ -30,13 +35,15 @@ export default function FactoriesTradingPage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#30d158]">Economy · Industry · Ship Capture</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Modular Factories, Trading &amp; Ship Boarding
         </h1>
       </div>
+
+      <GuideContext path="/factories-trading" />
 
       <div className="grid gap-4 md:grid-cols-2">
         <section className="rounded-[22px] border p-6 space-y-2.5" style={cardStyle}>
@@ -67,6 +74,12 @@ export default function FactoriesTradingPage() {
       <Link href="/gu-modder" className="inline-flex items-center gap-1.5 rounded-full bg-[#38bdf8] px-5 py-2.5 text-xs font-bold text-black hover:opacity-90">
         GU Modder Visual 3D Editor Guide <ArrowRight className="h-3.5 w-3.5" />
       </Link>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/enlist-admiral">Enlist mode</Link>
+        <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   fullName: "Galaxy Unwritten DB — Career Planner, Factions, Factories & GU Modder Wiki",
   url: "https://www.galaxyunwrittendb.com",
   description:
-    "Free interactive Starting Career & Faction Planner, 5 Human Factions & External Forces guide, Enlist-to-Admiral roadmap, Modular Factories & Trading guide, and GU Modder handbook for Galaxy Unwritten on Steam (App ID 5489350).",
+    "Compare five Galaxy Unwritten career paths and faction ships. Find your first fighter, plan trading runs and learn GU Modder with links to developer diaries.",
   email: "hello@galaxyunwrittendb.com",
   clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID ?? "",
   sameAs: (process.env.NEXT_PUBLIC_SAME_AS ?? "")

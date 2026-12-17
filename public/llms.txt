@@ -1,12 +1,20 @@
-# Galaxy Unwritten DB (https://www.galaxyunwrittendb.com)
+# Galaxy Unwritten DB
 
-> Unofficial interactive Starting Career & Faction Planner, Factions & Ships Guide, Enlist-to-Admiral Roadmap, Modular Factories & Trading Handbook, and GU Modder Guide for **Galaxy Unwritten** (by Exopoint Initiative, Steam App ID 5489350, Early Access Dec 18, 2026).
+> Independent fan reference. The planner compares starting roles using developer demonstrations. Its suggested career paths are editorial recommendations. Early Access rules can change.
 
-## Core Tools & Guides
-- **Interactive Starting Career & Faction Planner**: https://www.galaxyunwrittendb.com/
-- **Factions & Ships Guide (Orion, Helion, Meridian, Caldera, Varda & External Forces)**: https://www.galaxyunwrittendb.com/factions-ships
-- **Enlist Mode: Recruit to Admiral Fleet Command Guide**: https://www.galaxyunwrittendb.com/enlist-admiral
-- **Modular Factories, Trading License & Ship Boarding Guide**: https://www.galaxyunwrittendb.com/factories-trading
-- **GU Modder Visual 3D Modding Guide (.glb Ships & Modules)**: https://www.galaxyunwrittendb.com/gu-modder
-- **PC System Requirements (Official Steam Specs — 16 GB RAM, 80 GB Storage)**: https://www.galaxyunwrittendb.com/system-requirements
-- **Early Access Launch, Developer Diaries & Patch Notes**: https://www.galaxyunwrittendb.com/patch-notes
+## Tool and guides
+
+- [Career planner](https://www.galaxyunwrittendb.com/): Compare four ship starts and the Enlisted route. The planner offers suggestions based on the developer diaries.
+- [Factions & ships](https://www.galaxyunwrittendb.com/factions-ships): Compare the five human fleets by ship design: Orion for freight, Helion for speed, Meridian for shields, Caldera for armor and Varda for capital ships. These are fleet tendencies, not career restrictions.
+- [Enlist mode](https://www.galaxyunwrittendb.com/enlist-admiral): Choose Enlisted to start as a Recruit without buying a ship. Promotions expand your choice of faction ships. At Admiral rank the galaxy map adds fleet orders and diplomacy.
+- [Factories & trading](https://www.galaxyunwrittendb.com/factories-trading): Before selling ore, use a faction Trading License to compare prices at that faction’s stations. Check what you can carry back before choosing a destination. For boarding, reserve crew for both ships.
+- [GU Modder](https://www.galaxyunwrittendb.com/gu-modder): Start with a GLB hull. Place the cockpit, engine and weapon points, then check the view and engine alignment in a test flight. The editor derives damage zones from hull geometry.
+- [PC requirements](https://www.galaxyunwrittendb.com/system-requirements): Galaxy Unwritten lists 16 GB RAM and 80 GB free storage for both PC configurations. The minimum GPU options are a GTX 1060 with 6 GB or RX 580 with 8 GB.
+- [Release & diaries](https://www.galaxyunwrittendb.com/patch-notes): Steam lists December 18, 2026 for Early Access. Check the store for current availability. The developer diaries below describe planned features and demonstrations, not numbered patch releases.
+
+## Sources and corrections
+
+- [How these guides are sourced](https://www.galaxyunwrittendb.com/about)
+- [Report an error](https://www.galaxyunwrittendb.com/contact)
+- [Steam store](https://store.steampowered.com/app/5489350/)
+- [Official announcements](https://store.steampowered.com/news/app/5489350)

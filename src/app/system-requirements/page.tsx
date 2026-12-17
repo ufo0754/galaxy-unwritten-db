@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 
@@ -23,13 +25,15 @@ const JSON_LD = {
 export default function SystemRequirementsPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#6366f1]">Official Steam Store Specs · App ID 5489350</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Galaxy Unwritten System Requirements
         </h1>
       </div>
+
+      <GuideContext path="/system-requirements" />
 
       <section className="rounded-[22px] border p-6 overflow-x-auto" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>
         <table className="w-full min-w-[460px] text-left text-xs">
@@ -49,6 +53,12 @@ export default function SystemRequirementsPage() {
           </tbody>
         </table>
       </section>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/patch-notes">Release & diaries</Link>
+        <Link className="underline underline-offset-2" href="/gu-modder">GU Modder</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>
