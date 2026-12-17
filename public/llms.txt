@@ -1,0 +1,12 @@
+# Galaxy Unwritten DB (https://www.galaxyunwrittendb.com)
+
+> Unofficial interactive Starting Career & Faction Planner, Factions & Ships Guide, Enlist-to-Admiral Roadmap, Modular Factories & Trading Handbook, and GU Modder Guide for **Galaxy Unwritten** (by Exopoint Initiative, Steam App ID 5489350, Early Access Dec 18, 2026).
+
+## Core Tools & Guides
+- **Interactive Starting Career & Faction Planner**: https://www.galaxyunwrittendb.com/
+- **Factions & Ships Guide (Orion, Helion, Meridian, Caldera, Varda & External Forces)**: https://www.galaxyunwrittendb.com/factions-ships
+- **Enlist Mode: Recruit to Admiral Fleet Command Guide**: https://www.galaxyunwrittendb.com/enlist-admiral
+- **Modular Factories, Trading License & Ship Boarding Guide**: https://www.galaxyunwrittendb.com/factories-trading
+- **GU Modder Visual 3D Modding Guide (.glb Ships & Modules)**: https://www.galaxyunwrittendb.com/gu-modder
+- **PC System Requirements (Official Steam Specs — 16 GB RAM, 80 GB Storage)**: https://www.galaxyunwrittendb.com/system-requirements
+- **Early Access Launch, Developer Diaries & Patch Notes**: https://www.galaxyunwrittendb.com/patch-notes

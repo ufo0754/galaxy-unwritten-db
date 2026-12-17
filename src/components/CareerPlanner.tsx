@@ -1,0 +1,174 @@
+"use client";
+
+import { useState } from "react";
+import { Compass, Shield } from "lucide-react";
+
+const ROLES = [
+  {
+    id: "freelancer",
+    label: "Freelancer",
+    ship: "Wayfarer (Medium Multirole Fighter)",
+    focus: "Most flexible beginner start—space for mission contracts, light cargo, and spacesuit salvage.",
+    steps: [
+      "Filter mission boards for 'Easy' contracts to build safe starting credits.",
+      "Salvage wreck fields in your spacesuit for early equipment upgrades.",
+      "Buy a faction Trading License before scaling into your first trade/mining wingman.",
+    ],
+  },
+  {
+    id: "miner",
+    label: "Miner",
+    ship: "Dedicated Mining Ship",
+    focus: "Immediate asteroid harvesting, mineral yield tracking, and industrial supply chains.",
+    steps: [
+      "Harvest nearby asteroid belts and sell raw ore to high-demand stations.",
+      "Unlock a Trading License to spot station ore shortages directly on the sector map.",
+      "Reinvest profits into AI mining ships and modular refining station modules.",
+    ],
+  },
+  {
+    id: "trader",
+    label: "Trader",
+    ship: "Light Freighter",
+    focus: "Station price-sheet arbitrage, shortage runs, and automated freight logistics.",
+    steps: [
+      "Prioritize a faction Trading License immediately to compare prices across sectors.",
+      "Assign escort fighters before running high-value cargo through contested lanes.",
+      "Link modular station factories to supply your own trade routes.",
+    ],
+  },
+  {
+    id: "pirate",
+    label: "Pirate",
+    ship: "Heavy Fighter",
+    focus: "High-risk combat, ship disabling, and boarding-pod captures.",
+    steps: [
+      "Pick isolated targets and disable engines/shields rather than destroying valuable hulls.",
+      "Bring enough spare crew and combat robots before launching boarding pods so you can fly both ships home.",
+      "Keep a friendly black-market or neutral sector ready for repairs and fencing.",
+    ],
+  },
+  {
+    id: "enlist",
+    label: "Enlist Mode",
+    ship: "Borrowed Faction Light Fighter",
+    focus: "Start as a faction recruit, earn promotions, command wingmen, and unlock the Admiral Tab.",
+    steps: [
+      "Fly faction assignments to climb ranks and unlock larger warship classes.",
+      "Use tactical wingman orders (such as pulling back at 50% hull) to preserve squadrons.",
+      "Reach Admiral rank to move entire fleets, declare wars, and defend sectors.",
+    ],
+  },
+];
+
+const FACTIONS = [
+  { id: "orion", name: "Orion", style: "Logistics & Freight Security (Notable ship: Camel freighter)" },
+  { id: "helion", name: "Helion", style: "High-Speed Intercept Tactics (Notable ship: Flarestrike)" },
+  { id: "meridian", name: "Meridian", style: "Heavy Shielding & Infrastructure (Notable ships: Seedwright, Greenmantle)" },
+  { id: "caldera", name: "Caldera", style: "Heavy Industrial Armor Plating (Mining & Heavy Warships)" },
+  { id: "varda", name: "Varda", style: "Massive Military Scale (Notable ship: Imperator dreadnought)" },
+];
+
+export function CareerPlanner() {
+  const [roleId, setRoleId] = useState("freelancer");
+  const [factionId, setFactionId] = useState("orion");
+
+  const role = ROLES.find((r) => r.id === roleId) ?? ROLES[0];
+  const faction = FACTIONS.find((f) => f.id === factionId) ?? FACTIONS[0];
+
+  return (
+    <section
+      className="rounded-[28px] border p-6 sm:p-8 space-y-6"
+      style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}
+    >
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-2">
+          <Compass className="h-5 w-5 text-[#38bdf8]" />
+          <h2 className="text-base font-semibold sm:text-lg" style={{ color: "var(--ap-text)" }}>
+            Starting Career &amp; Faction Planner
+          </h2>
+        </div>
+        <span className="text-[11px] font-medium" style={{ color: "var(--ap-muted)" }}>
+          EA Launch Dec 18, 2026
+        </span>
+      </div>
+
+      {/* Role Selector (2-row responsive wrap on 320px) */}
+      <div className="space-y-2">
+        <p className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: "var(--ap-muted)" }}>
+          1. Choose Opening Career
+        </p>
+        <div className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap">
+          {ROLES.map((r) => {
+            const active = r.id === roleId;
+            return (
+              <button
+                key={r.id}
+                type="button"
+                onClick={() => setRoleId(r.id)}
+                className="rounded-xl border px-3 py-2 text-xs font-semibold transition"
+                style={{
+                  backgroundColor: active ? "#38bdf8" : "var(--ap-recessed)",
+                  borderColor: active ? "#38bdf8" : "var(--ap-border)",
+                  color: active ? "#000000" : "var(--ap-text)",
+                }}
+              >
+                {r.label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Faction Selector */}
+      <div className="space-y-2">
+        <p className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: "var(--ap-muted)" }}>
+          2. Choose Human Faction Alignment
+        </p>
+        <div className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap">
+          {FACTIONS.map((f) => {
+            const active = f.id === factionId;
+            return (
+              <button
+                key={f.id}
+                type="button"
+                onClick={() => setFactionId(f.id)}
+                className="rounded-xl border px-3 py-2 text-xs font-semibold transition"
+                style={{
+                  backgroundColor: active ? "#30d158" : "var(--ap-recessed)",
+                  borderColor: active ? "#30d158" : "var(--ap-border)",
+                  color: active ? "#000000" : "var(--ap-text)",
+                }}
+              >
+                {f.name}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Output Plan */}
+      <div className="rounded-2xl border p-5 space-y-3" style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)" }}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>
+            Starting Ship: <span className="text-[#38bdf8]">{role.ship}</span>
+          </p>
+          <span className="inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold" style={{ borderColor: "var(--ap-border)", color: "#30d158" }}>
+            <Shield className="h-3 w-3" /> {faction.name}
+          </span>
+        </div>
+        <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <strong style={{ color: "var(--ap-text)" }}>Role Focus:</strong> {role.focus}
+        </p>
+        <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <strong style={{ color: "var(--ap-text)" }}>Faction Doctrine:</strong> {faction.style}
+        </p>
+        <ol className="space-y-1.5 text-xs leading-relaxed list-decimal pl-4 pt-1" style={{ color: "var(--ap-muted)" }}>
+          {role.steps.map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
