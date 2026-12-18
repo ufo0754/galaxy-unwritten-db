@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/gu-modder`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/system-requirements`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/patch-notes`, lastModified: "2026-12-18", changeFrequency: "daily", priority: 0.9 },
+    { url: `${base}/multiplayer-coop`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/roadmap-faq`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/boarding-crew`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/about`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.4 },

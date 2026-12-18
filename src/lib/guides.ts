@@ -51,10 +51,36 @@ export const guides = {
   },
   "/patch-notes": {
     label: "Release & diaries",
-    answer: "Steam lists December 18, 2026 for Early Access. Check the store for current availability. The developer diaries below describe planned features and demonstrations, not numbered patch releases.",
+    answer: "Steam lists December 18, 2026 for Early Access. Developer Diary #08 (Dec 18, 2026) announced two beta multiplayer modes (4-player Co-Galaxy and 16-player Onslaught) plus experimental MCP AI companions. Diaries describe planned launch features, not post-launch patch logs.",
     sources: [
+      ["Developer diary #08", "https://store.steampowered.com/news/app/5489350/view/204514440888975834"],
       ["Steam release listing", "https://store.steampowered.com/app/5489350/"],
       ["Developer news", "https://store.steampowered.com/news/app/5489350"],
+    ],
+  },
+  "/multiplayer-coop": {
+    label: "Multiplayer & co-op",
+    answer: "Developer Diary #08 announces two launch beta multiplayer modes: Co-Galaxy (up to 4 players in one shared sandbox with host-controlled AI takeover when someone logs off) and Onslaught (solo or up to 16 players co-op vs NPCs). Both modes support mods, and solo or Co-Galaxy hosts can invite experimental AI companions via the built-in MCP server with voice commands.",
+    sources: [
+      ["Developer diary #08", "https://store.steampowered.com/news/app/5489350/view/204514440888975834"],
+      ["Steam store page", "https://store.steampowered.com/app/5489350/"],
+    ],
+  },
+  "/roadmap-faq": {
+    label: "Roadmap & FAQ",
+    answer: "Galaxy Unwritten launches into Steam Early Access with single-player plus two beta multiplayer modes announced in Developer Diary #08 (4-player Co-Galaxy and 16-player Onslaught). Official Gamefound milestones plan DLC #1 for March 2027, with DLC #2 scheduled for a later date to be announced.",
+    sources: [
+      ["Developer diary #08", "https://store.steampowered.com/news/app/5489350/view/204514440888975834"],
+      ["Steam store page", "https://store.steampowered.com/app/5489350/"],
+      ["Gamefound project page", "https://gamefound.com/en/projects/exopointinitiative/galaxy-unwritten"],
+    ],
+  },
+  "/boarding-crew": {
+    label: "Boarding & crew",
+    answer: "Disable enemy ships instead of destroying them to launch room-to-room boarding parties from overhead or crew-eye view. Developer Diary #06 shows captured enemy crew offering to switch sides at a fraction of veteran mercenary hire costs—bring spare crew to pilot both hulls.",
+    sources: [
+      ["Developer diary #06", "https://store.steampowered.com/news/app/5489350/view/684147707010351322"],
+      ["Developer diary #02", "https://store.steampowered.com/news/app/5489350/view/703286737531569020"],
     ],
   },
 } as const;

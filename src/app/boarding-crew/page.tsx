@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -38,6 +39,8 @@ export default function BoardingCrewPage() {
         </h1>
       </div>
 
+      <GuideContext path="/boarding-crew" />
+
       <div className="grid gap-4 md:grid-cols-3">
         <section className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>
           <Crosshair className="h-5 w-5 text-[#f43f5e]" />
@@ -67,6 +70,9 @@ export default function BoardingCrewPage() {
       <div className="flex flex-wrap gap-3">
         <Link href="/factories-trading" className="inline-flex items-center gap-1.5 rounded-full bg-[#38bdf8] px-5 py-2.5 text-xs font-bold text-black hover:opacity-90">
           Factories &amp; Trading License Guide <ArrowRight className="h-3.5 w-3.5" />
+        </Link>
+        <Link href="/multiplayer-coop" className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>
+          Multiplayer &amp; Co-op Guide
         </Link>
         <Link href="/roadmap-faq" className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>
           Roadmap, Multiplayer &amp; 2027 DLC FAQ

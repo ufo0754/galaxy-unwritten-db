@@ -7,7 +7,7 @@ import { ExternalLink } from "lucide-react";
 export const metadata = pageMetadata("/patch-notes", {
   title: "Galaxy Unwritten Patch Notes & Early Access Launch (Dec 18, 2026)",
   description:
-    "Track Galaxy Unwritten (Steam App 5489350) December 18, 2026 Early Access launch updates and official Developer Diaries #01–#07 with direct Steam News & SteamDB links.",
+    "Track Galaxy Unwritten (Steam App 5489350) December 18, 2026 Early Access launch updates and official Developer Diaries #01–#08 (incl. Co-Galaxy 4P, Onslaught 16P & MCP AI companions) with direct Steam News links.",
 });
 
 const FAQS = [
@@ -29,6 +29,7 @@ const JSON_LD = {
 
 const DIARIES = [
   { source: "https://store.steampowered.com/app/5489350/", date: "Dec 18, 2026", title: "Steam Early Access (scheduled)", note: "Scheduled Early Access release on Steam PC (App ID 5489350)." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975834", date: "Dec 18, 2026", title: "Developer Diary #08 — Why We Hid the Main Menu", note: "Revealed two launch beta multiplayer modes: Co-Galaxy (up to 4P shared sandbox + AI ship takeover) and Onslaught (up to 16P co-op vs NPCs), multiplayer mod support, and experimental MCP AI companions with voice commands." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975363", date: "Dec 17, 2026", title: "Developer Diary #07 — From 3D Model to First Flight", note: "Showcased GU Modder visual 3D ship importing and flight setup." },
   { source: "https://store.steampowered.com/news/app/5489350/view/684147707010351322", date: "Dec 16, 2026", title: "Developer Diary #06 — From Prisoner to Captain", note: "Detailed boarding, progression, and ship capture mechanics." },
   { source: "https://store.steampowered.com/news/app/5489350/view/684147707010351111", date: "Dec 16, 2026", title: "Developer Diary #05 — From Recruit to Admiral", note: "Covered Enlist Mode promotions, wingman orders, and the Admiral Tab." },
@@ -75,6 +76,7 @@ export default function PatchNotesPage() {
 
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/multiplayer-coop">Multiplayer &amp; co-op</Link>
         <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>
         <Link className="underline underline-offset-2" href="/enlist-admiral">Enlist mode</Link>
         <Link className="underline underline-offset-2" href="/boarding-crew">Boarding &amp; crew</Link>
