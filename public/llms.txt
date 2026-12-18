@@ -11,6 +11,8 @@
 - [GU Modder](https://www.galaxyunwrittendb.com/gu-modder): Start with a GLB hull. Place the cockpit, engine and weapon points, then check the view and engine alignment in a test flight. The editor derives damage zones from hull geometry.
 - [PC requirements](https://www.galaxyunwrittendb.com/system-requirements): Galaxy Unwritten lists 16 GB RAM and 80 GB free storage for both PC configurations. The minimum GPU options are a GTX 1060 with 6 GB or RX 580 with 8 GB.
 - [Release & diaries](https://www.galaxyunwrittendb.com/patch-notes): Steam lists December 18, 2026 for Early Access. Check the store for current availability. The developer diaries below describe planned features and demonstrations, not numbered patch releases.
+- [Roadmap & FAQ](https://www.galaxyunwrittendb.com/roadmap-faq): Answers on single-player-only design (no multiplayer/co-op), Early Access scope, planned 2027 DLC roadmap starting March 2027, and stretch goals from official developer updates.
+- [Boarding & crew](https://www.galaxyunwrittendb.com/boarding-crew): Room-to-room ship boarding mechanics, Dev Diary #06 prisoner-to-captain recruitment workflow, and Planetary Skyhooks for orbital logistics.
 
 ## Sources and corrections
 

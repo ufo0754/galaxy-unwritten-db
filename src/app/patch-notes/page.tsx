@@ -77,6 +77,8 @@ export default function PatchNotesPage() {
         <span className="font-semibold">Related guides</span>
         <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>
         <Link className="underline underline-offset-2" href="/enlist-admiral">Enlist mode</Link>
+        <Link className="underline underline-offset-2" href="/boarding-crew">Boarding &amp; crew</Link>
+        <Link className="underline underline-offset-2" href="/roadmap-faq">Roadmap &amp; FAQ</Link>
         <Link className="underline underline-offset-2" href="/gu-modder">GU Modder</Link>
       </nav>
 
