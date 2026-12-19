@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-18";
+export const reviewedOn = "2026-12-19";
 
 export const guides = {
   "/": {
@@ -44,18 +44,19 @@ export const guides = {
   },
   "/system-requirements": {
     label: "PC requirements",
-    answer: "Galaxy Unwritten lists 16 GB RAM and 80 GB free storage for both PC configurations. The minimum GPU options are a GTX 1060 with 6 GB or RX 580 with 8 GB.",
+    answer: "Galaxy Unwritten lists 16 GB RAM and 80 GB free storage (min GTX 1060 6GB / RX 580 8GB). If you hit shader-compile crashes (e.g., Intel Arc A770), Patch 0.9.8 added the -DeviceProfile=GUCompatibility Steam launch option.",
     sources: [
       ["Steam PC specifications", "https://store.steampowered.com/app/5489350/"],
+      ["Patch 0.9.8 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888975979"],
     ],
   },
   "/patch-notes": {
     label: "Release & diaries",
-    answer: "Steam lists December 18, 2026 for Early Access. Developer Diary #08 (Dec 18, 2026) announced two beta multiplayer modes (4-player Co-Galaxy and 16-player Onslaught) plus experimental MCP AI companions. Diaries describe planned launch features, not post-launch patch logs.",
+    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Day-1 Patch 0.9.8 (Dec 19, 2026) added -DeviceProfile=GUCompatibility for shader crashes, AZERTY radio keybinds, Cargo Jettison, and Outpost salvage buying.",
     sources: [
+      ["Patch 0.9.8 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888975979"],
       ["Developer diary #08", "https://store.steampowered.com/news/app/5489350/view/204514440888975834"],
       ["Steam release listing", "https://store.steampowered.com/app/5489350/"],
-      ["Developer news", "https://store.steampowered.com/news/app/5489350"],
     ],
   },
   "/multiplayer-coop": {

@@ -5,9 +5,9 @@ import { pageMetadata } from "@/lib/page-metadata";
 import { ExternalLink } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes", {
-  title: "Galaxy Unwritten Patch Notes & Early Access Launch (Dec 18, 2026)",
+  title: "Galaxy Unwritten Patch Notes (Build 0.9.8) & Early Access Launch (Dec 2026)",
   description:
-    "Track Galaxy Unwritten (Steam App 5489350) December 18, 2026 Early Access launch updates and official Developer Diaries #01–#08 (incl. Co-Galaxy 4P, Onslaught 16P & MCP AI companions) with direct Steam News links.",
+    "Track Galaxy Unwritten (Steam App 5489350, live at $19.99) patches: Build 0.9.8 (-DeviceProfile=GUCompatibility Intel Arc/shader crash fix, AZERTY radio bindings, Cargo Jettison, salvage buyback) & Developer Diaries #01–#08.",
 });
 
 const FAQS = [
@@ -28,7 +28,8 @@ const JSON_LD = {
 };
 
 const DIARIES = [
-  { source: "https://store.steampowered.com/app/5489350/", date: "Dec 18, 2026", title: "Steam Early Access (scheduled)", note: "Scheduled Early Access release on Steam PC (App ID 5489350)." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975979", date: "Dec 19, 2026", title: "Early Access Patch 0.9.8 (Day-1 Hotfix)", note: "Added -DeviceProfile=GUCompatibility launch option (disables RT/Lumen/Nanite for Intel Arc A770 & shader-compile crashes), AZERTY radio-reply rebinding, in-game changelog ('i' button), right-click Cargo Jettison (30-min container, O tractor beam), Outpost salvage buying, 80% spare module buyback, and asteroid camera/travel-drive fixes." },
+  { source: "https://store.steampowered.com/app/5489350/", date: "Dec 18, 2026", title: "Steam Early Access Launch — Live Now ($19.99)", note: "Officially unlocked on Steam PC (App ID 5489350) at $19.99 USD with single-player plus beta Co-Galaxy & Onslaught multiplayer." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975834", date: "Dec 18, 2026", title: "Developer Diary #08 — Why We Hid the Main Menu", note: "Revealed two launch beta multiplayer modes: Co-Galaxy (up to 4P shared sandbox + AI ship takeover) and Onslaught (up to 16P co-op vs NPCs), multiplayer mod support, and experimental MCP AI companions with voice commands." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975363", date: "Dec 17, 2026", title: "Developer Diary #07 — From 3D Model to First Flight", note: "Showcased GU Modder visual 3D ship importing and flight setup." },
   { source: "https://store.steampowered.com/news/app/5489350/view/684147707010351322", date: "Dec 16, 2026", title: "Developer Diary #06 — From Prisoner to Captain", note: "Detailed boarding, progression, and ship capture mechanics." },

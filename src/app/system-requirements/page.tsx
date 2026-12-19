@@ -11,6 +11,10 @@ export const metadata = pageMetadata("/system-requirements", {
 
 const FAQS = [
   {
+    q: "How do I fix Galaxy Unwritten shader crashes on Intel Arc or older GPUs?",
+    a: "Per Early Access Patch 0.9.8 (Dec 19, 2026), add -DeviceProfile=GUCompatibility to Steam Launch Options. This disables ray tracing, Lumen, Nanite, and virtual shadows to resolve shader compilation crashes reported on GPUs such as Intel Arc A770.",
+  },
+  {
     q: "How much disk space and RAM does Galaxy Unwritten require?",
     a: "Official Steam specs list 16 GB RAM (for both minimum and recommended) and 80 GB of available storage, plus a DirectX 12 GPU with at least 6 GB VRAM (GTX 1060 6GB / RX 580 8GB).",
   },
@@ -52,6 +56,19 @@ export default function SystemRequirementsPage() {
             <tr><td className="py-3 pr-4 font-semibold">DirectX &amp; Storage</td><td className="py-3 pr-4" style={{ color: "var(--ap-muted)" }}>DirectX 12 · 80 GB</td><td className="py-3" style={{ color: "var(--ap-muted)" }}>DirectX 12 · 80 GB</td></tr>
           </tbody>
         </table>
+      </section>
+
+      <section className="rounded-[22px] border p-5 space-y-2" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>
+        <h2 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>
+          Day-1 Shader Crash Fix (Patch 0.9.8 Launch Option)
+        </h2>
+        <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          If Galaxy Unwritten crashes during initial shader compilation (especially on Intel Arc A770 or older DX12 GPUs), official{" "}
+          <a href="https://store.steampowered.com/news/app/5489350/view/204514440888975979" target="_blank" rel="noopener noreferrer" className="underline">
+            Patch 0.9.8
+          </a>{" "}
+          added the Steam Launch Option <code className="break-all" style={{ color: "var(--ap-text)" }}>-DeviceProfile=GUCompatibility</code> to disable ray tracing, Lumen, Nanite, and virtual shadows.
+        </p>
       </section>
 
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
