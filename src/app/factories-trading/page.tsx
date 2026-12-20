@@ -5,15 +5,23 @@ import Link from "next/link";
 import { Factory, Crosshair, ArrowRight } from "lucide-react";
 
 export const metadata = pageMetadata("/factories-trading", {
-  title: "Galaxy Unwritten Modular Factories, Trading License & Ship Boarding Guide",
+  title: "Galaxy Unwritten Modular Factories, Trading License & Multi-Ship Automation Guide",
   description:
-    "How to make money early in Galaxy Unwritten (Easy contracts, spacesuit salvage, Trading License sector price comparisons), link modular station factories, and capture ships with boarding pods.",
+    "How to make money early in Galaxy Unwritten (Trading License to sell hauled ore, Travel Drive mining tip), use v1.0.3 multi-ship Automation, Bold vs Careful station trader safety, +10 trade standing, modular factories, and ship boarding.",
 });
 
 const FAQS = [
   {
     q: "Why should I buy a Trading License early in Galaxy Unwritten?",
-    a: "Purchasing a faction Trading License unlocks direct station price comparisons right on your sector map, making trade arbitrage and ore-shortage runs dramatically faster.",
+    a: "Buy a faction Trading License early so stations will buy your hauled ore and so you unlock direct station price comparisons right on your sector map, making trade arbitrage and ore-shortage runs dramatically faster.",
+  },
+  {
+    q: "Why aren't my mining lasers firing at an asteroid?",
+    a: "Turn off Travel Drive before trying to mine. If Travel Drive is still engaged, mining lasers will not respond.",
+  },
+  {
+    q: "What is the difference between Bold and Careful station trader safety (v1.0.3)?",
+    a: "Careful (the default) routes station ships around sectors that have seen combat in the last 10 minutes. Bold ignores fights along the route for faster deliveries, accepting the risk of ship destruction.",
   },
   {
     q: "What do I need before boarding and capturing an enemy ship?",
@@ -52,8 +60,10 @@ export default function FactoriesTradingPage() {
             <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>Trading License &amp; Modular Factories</h2>
           </div>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Early Cash:</strong> Filter mission boards for &ldquo;Easy&rdquo; contracts, run bounties, mine asteroids, and perform spacesuit salvage around shipwrecks.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Trading License:</strong> Unlocks sector-wide station price comparisons directly on your map.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Early Cash &amp; Trading License:</strong> Buy a <strong style={{ color: "var(--ap-text)" }}>Trading License</strong> early so faction stations buy your hauled ore and show sector-wide price comparisons on your map. Pair with &ldquo;Easy&rdquo; contracts, bounties, and spacesuit salvage.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Beginner Mining Fix:</strong> If your mining lasers do not respond, turn off <strong style={{ color: "var(--ap-text)" }}>Travel Drive</strong> first.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Multi-Ship Automation &amp; Salvage (v1.0.3):</strong> Select multiple ships to Start/Stop Auto trade, Auto mining, or Auto recycle together in the Automation window, or select multiple Gleaners/Packrat Reclaimers and right-click a wreck to assign the nearest first with overflow to nearby wrecks.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Station Ship Safety &amp; Standing (v1.0.3):</strong> Set station ships to <strong style={{ color: "var(--ap-text)" }}>Careful</strong> (default, avoids sectors with combat in the last 10 mins) or <strong style={{ color: "var(--ap-text)" }}>Bold</strong> (ignores fights on the way, risk of destruction). Selling to faction stations raises standing up to <strong style={{ color: "var(--ap-text)" }}>+10</strong>, including automated ships.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Station Industry:</strong> Link modular station structures into factories that refine mined ore and supply your expanding faction territory.</li>
           </ul>
         </section>

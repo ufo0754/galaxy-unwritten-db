@@ -5,9 +5,9 @@ import { pageMetadata } from "@/lib/page-metadata";
 import { ExternalLink } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes", {
-  title: "Galaxy Unwritten Patch Notes (Build 0.9.8) & Early Access Launch (Dec 2026)",
+  title: "Galaxy Unwritten Patch Notes (v1.0.3, v1.0.0–1.0.2, v0.9.9) & Dev Diaries",
   description:
-    "Track Galaxy Unwritten (Steam App 5489350, live at $19.99) patches: Build 0.9.8 (-DeviceProfile=GUCompatibility Intel Arc/shader crash fix, AZERTY radio bindings, Cargo Jettison, salvage buyback) & Developer Diaries #01–#08.",
+    "Track official Galaxy Unwritten (Steam App 5489350) patches: v1.0.3 (multi-ship Automation & salvage, Bold/Careful trader safety, +10 trade standing), v1.0.0–1.0.2 (cockpit FOV/displays, GU Modder markers & textures), v0.9.9 (SETA SHIFT+4, courier gear), and v0.9.8.",
 });
 
 const FAQS = [
@@ -28,6 +28,9 @@ const JSON_LD = {
 };
 
 const DIARIES = [
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976477", date: "Dec 20, 2026", title: "Galaxy Unwritten 1.0.3", note: "Added multi-ship salvage orders (select multiple Gleaners/Packrat Reclaimers and right-click a wreck to assign the nearest first with overflow to nearby wrecks), multi-ship Automation window (Auto trade, Auto mining, Auto recycle Start/Stop for all selected ships), station ship safety settings (Bold ignores fights on the way at risk of destruction vs Careful default avoiding sectors with combat in the last 10 mins), trading standing gains up to +10 when selling to faction stations (automated ships included), and customizable autosave intervals." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976163", date: "Dec 20, 2026", title: "Versions 1.0.0, 1.0.1 and 1.0.2", note: "Added cockpit view settings with an independent FOV slider (40°–120°) and live display scaling up to 175% for all 3 cockpit screens. Expanded GU Modder hardpoint tools with mirrored pair placement, hull edge/face snapping, double-click orbit, GLB/glTF empty marker import (GU_Turret_T1, GU_Gun_G1), plus custom PNG/JPEG ship textures, weapon bolt colors, and engine glow colors." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976037", date: "Dec 19, 2026", title: "Version 0.9.9", note: "Added an invert pitch camera toggle, courier gear delivery to crew stationed on other ships, patrol merit counting toward promotions, Y key to clear target, and rebindable SHIFT + 4 SETA time acceleration." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975979", date: "Dec 19, 2026", title: "Early Access Patch 0.9.8 (Day-1 Hotfix)", note: "Added -DeviceProfile=GUCompatibility launch option (disables RT/Lumen/Nanite for Intel Arc A770 & shader-compile crashes), AZERTY radio-reply rebinding, in-game changelog ('i' button), right-click Cargo Jettison (30-min container, O tractor beam), Outpost salvage buying, 80% spare module buyback, and asteroid camera/travel-drive fixes." },
   { source: "https://store.steampowered.com/app/5489350/", date: "Dec 18, 2026", title: "Steam Early Access Launch — Live Now ($19.99)", note: "Officially unlocked on Steam PC (App ID 5489350) at $19.99 USD with single-player plus beta Co-Galaxy & Onslaught multiplayer." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888975834", date: "Dec 18, 2026", title: "Developer Diary #08 — Why We Hid the Main Menu", note: "Revealed two launch beta multiplayer modes: Co-Galaxy (up to 4P shared sandbox + AI ship takeover) and Onslaught (up to 16P co-op vs NPCs), multiplayer mod support, and experimental MCP AI companions with voice commands." },

@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-19";
+export const reviewedOn = "2026-12-20";
 
 export const guides = {
   "/": {
@@ -27,8 +27,9 @@ export const guides = {
   },
   "/factories-trading": {
     label: "Factories & trading",
-    answer: "Before selling ore, use a faction Trading License to compare prices at that faction’s stations. Check what you can carry back before choosing a destination. For boarding, reserve crew for both ships.",
+    answer: "Buy a Trading License early so stations buy your hauled ore and show sector-wide prices, and turn off Travel Drive if mining lasers do not respond. Patch 1.0.3 adds multi-ship Automation (Auto trade/mining/recycle), Bold vs Careful station ship safety, and trade standing gains up to +10.",
     sources: [
+      ["Patch 1.0.3 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976477"],
       ["Developer diary #04", "https://store.steampowered.com/news/app/5489350/view/699909759597283167"],
       ["Developer diary #02", "https://store.steampowered.com/news/app/5489350/view/703286737531569020"],
       ["Developer diary #06", "https://store.steampowered.com/news/app/5489350/view/684147707010351322"],
@@ -36,8 +37,9 @@ export const guides = {
   },
   "/gu-modder": {
     label: "GU Modder",
-    answer: "Start with a GLB hull. Place the cockpit, engine and weapon points, then check the view and engine alignment in a test flight. The editor derives damage zones from hull geometry.",
+    answer: "Start with a GLB/glTF hull. Versions 1.0.0–1.0.2 added mirrored hardpoint placement, hull edge/face snapping, double-click orbit, GLB/glTF empty marker import (GU_Turret_T1, GU_Gun_G1), and custom PNG/JPEG ship textures plus weapon bolt and engine glow colors.",
     sources: [
+      ["Versions 1.0.0–1.0.2 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976163"],
       ["Developer diary #07", "https://store.steampowered.com/news/app/5489350/view/204514440888975363"],
       ["Steam game overview", "https://store.steampowered.com/app/5489350/"],
     ],
@@ -52,8 +54,11 @@ export const guides = {
   },
   "/patch-notes": {
     label: "Release & diaries",
-    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Day-1 Patch 0.9.8 (Dec 19, 2026) added -DeviceProfile=GUCompatibility for shader crashes, AZERTY radio keybinds, Cargo Jettison, and Outpost salvage buying.",
+    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Patches v0.9.9–v1.0.3 (Dec 19–20, 2026) added multi-ship Automation & salvage, Bold vs Careful station trader safety, +10 trade standing, cockpit FOV (40°–120°) & 175% display scaling, GU Modder GLB/glTF markers & textures, and SHIFT + 4 SETA.",
     sources: [
+      ["Patch 1.0.3 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976477"],
+      ["Versions 1.0.0–1.0.2 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976163"],
+      ["Version 0.9.9 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976037"],
       ["Patch 0.9.8 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888975979"],
       ["Developer diary #08", "https://store.steampowered.com/news/app/5489350/view/204514440888975834"],
       ["Steam release listing", "https://store.steampowered.com/app/5489350/"],

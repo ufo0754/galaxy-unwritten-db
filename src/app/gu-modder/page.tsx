@@ -5,19 +5,23 @@ import { pageMetadata } from "@/lib/page-metadata";
 import { Boxes } from "lucide-react";
 
 export const metadata = pageMetadata("/gu-modder", {
-  title: "Galaxy Unwritten GU Modder Guide: .glb 3D Ships, Modules & Faction Modding",
+  title: "Galaxy Unwritten GU Modder Guide: .glb 3D Ships, Markers, Textures & Faction Modding",
   description:
-    "How to use Galaxy Unwritten's built-in visual GU Modder tool (Developer Diary #07): import .glb 3D models, place turrets & cockpits, auto-generate damage zones, and edit station modules.",
+    "How to use Galaxy Unwritten's built-in visual GU Modder tool (v1.0.0–1.0.2 & Dev Diary #07): import .glb/.gltf models with GU_Turret_T1 & GU_Gun_G1 empty markers, mirrored hardpoints, hull snapping, and custom PNG/JPEG textures & glow colors.",
 });
 
 const FAQS = [
   {
     q: "Do I need programming skills to make mods in Galaxy Unwritten?",
-    a: "No deep coding is required for standard content mods. GU Modder provides a visual editor to import .glb 3D models, set engine trails and turret/cockpit hardpoints, auto-generate wing/hull damage zones, and adjust station modules, equipment stats, and faction traits.",
+    a: "No deep coding is required for standard content mods. GU Modder provides a visual editor to import .glb/.gltf 3D models, place mirrored turret/cockpit hardpoints with hull edge/face snapping, apply custom PNG/JPEG textures and weapon/engine glow colors, auto-generate wing/hull damage zones, and adjust station modules, equipment stats, and faction traits.",
+  },
+  {
+    q: "How do GLB/glTF empty markers work in GU Modder (v1.0.0–1.0.2)?",
+    a: "You can pre-place named empty nodes such as GU_Turret_T1 and GU_Gun_G1 inside your 3D software before exporting to .glb/.gltf. GU Modder reads those empty markers on import so weapon and turret hardpoints populate automatically.",
   },
   {
     q: "How can I check a new ship before adding more equipment?",
-    a: "Inspect engine trails from behind, switch to cockpit view and test how a wing separates. For a curved stern, try several smaller engine effects along the curve.",
+    a: "Inspect engine trails from behind, switch to cockpit view (now with an independent 40°–120° FOV slider and up to 175% display zoom) and test how a wing separates. For a curved stern, try several smaller engine effects along the curve.",
   },
 ];
 
@@ -47,9 +51,11 @@ export default function GuModderPage() {
           <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>From 3D Model to First Flight</h2>
         </div>
         <ul className="space-y-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-          <li>• <strong style={{ color: "var(--ap-text)" }}>3D Ship Import (.glb):</strong> Import custom <code>.glb</code> models directly into GU Modder and map engine exhaust paths, cockpit cameras, and turret hardpoints visually.</li>
-          <li>• <strong style={{ color: "var(--ap-text)" }}>Automatic Damage Zones:</strong> Generate breakable ship sections (such as detachable wings during real-time combat) without manual scripting.</li>
-          <li>• <strong style={{ color: "var(--ap-text)" }}>Full Sandbox Scope:</strong> Edit station modules, weapon/shield equipment stats, faction traits, and local galaxy generation rules.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>3D Ship Import (.glb / .gltf):</strong> Import custom <code>.glb</code>/<code>.gltf</code> models directly into GU Modder and map engine exhaust paths, cockpit cameras, and turret hardpoints visually.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>Mirrored Hardpoints &amp; Snapping (v1.0.0–1.0.2):</strong> Place mirrored hardpoint pairs symmetrically, snap points directly to hull edges or faces, and double-click to orbit around the active part.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>GLB/glTF Empty Marker Import (v1.0.0–1.0.2):</strong> Author empty markers like <code>GU_Turret_T1</code> and <code>GU_Gun_G1</code> in Blender or your 3D editor so GU Modder imports hardpoints automatically.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>Custom Textures &amp; Glow Colors (v1.0.0–1.0.2):</strong> Apply custom PNG/JPEG ship hull textures and tune custom weapon bolt and engine glow colors.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>Automatic Damage Zones &amp; Sandbox Scope:</strong> Generate breakable ship sections (such as detachable wings) without scripting, and edit station modules, equipment stats, faction traits, and galaxy generation rules.</li>
         </ul>
       </section>
 
