@@ -62,24 +62,19 @@ const ICON_TILES = [
 
 export default function HomePage() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 space-y-10">
+    <div className="station mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 space-y-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
 
       {/* Icon-First Minimal Hero */}
-      <section className="space-y-3 text-center">
-        <h1 className="text-3xl font-semibold tracking-tight sm:text-5xl" style={{ color: "var(--ap-text)" }}>
-          Galaxy Unwritten DB.
-        </h1>
-        <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold" style={{ color: "var(--ap-muted)" }}>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>🚀 5 Careers</span>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>🛡️ 5 Human Factions</span>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>🏭 Factories</span>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>🧩 GU Modder</span>
-        </div>
+      <section className="mission">
+        <strong>Flight deck</strong>
+        <h1>Galaxy Unwritten DB.</h1>
+        <p>Pick a career and keep your first flights on track.</p>
       </section>
 
+
       {/* Clean 6-Tile Universal Icon Launcher */}
-      <section aria-label="Galaxy Unwritten Guides" className="grid grid-cols-3 gap-2.5 sm:grid-cols-6">
+      <section aria-label="Galaxy Unwritten Guides" className="shortcuts grid grid-cols-3 gap-2.5 sm:grid-cols-6">
         {ICON_TILES.map((item) => {
           const Icon = item.icon;
           return (
