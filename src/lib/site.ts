@@ -13,10 +13,6 @@ export const SITE_CONFIG = {
   steamAppId: "5489350",
   indexNowKey: "6f1c4b8e3a9d5027c6e4a1f8d3b5c206",
   sisterSites: [
-    { name: "Dirt Town DB", url: "https://www.dirttowndb.com" },
-    { name: "Defilade DB", url: "https://www.defiladedb.com" },
     { name: "DataCenter Tycoon DB", url: "https://www.datacentertycoondb.com" },
-    { name: "Abyssal Lapidary DB", url: "https://www.abyssallapidarydb.com" },
-    { name: "BankShot Daily", url: "https://www.bankshotdaily.com" },
   ],
 };
