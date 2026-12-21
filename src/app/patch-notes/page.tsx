@@ -5,9 +5,9 @@ import { pageMetadata } from "@/lib/page-metadata";
 import { ExternalLink } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes", {
-  title: "Galaxy Unwritten Patch Notes (v1.0.3, v1.0.0–1.0.2, v0.9.9) & Dev Diaries",
+  title: "Galaxy Unwritten Patch Notes (v1.0.4, BRAIN & Voice, v1.0.3, v1.0.0–1.0.2) & Dev Diaries",
   description:
-    "Track official Galaxy Unwritten (Steam App 5489350) patches: v1.0.3 (multi-ship Automation & salvage, Bold/Careful trader safety, +10 trade standing), v1.0.0–1.0.2 (cockpit FOV/displays, GU Modder markers & textures), v0.9.9 (SETA SHIFT+4, courier gear), and v0.9.8.",
+    "Track official Galaxy Unwritten (Steam App 5489350) patches: v1.0.4 (Co-Galaxy co-op fixes, Turtle formation, jump-gate bypass), BRAIN and Voice MCP AI companions, v1.0.3 (multi-ship Automation & salvage, Bold/Careful safety), v1.0.0–1.0.2, v0.9.9, and v0.9.8.",
 });
 
 const FAQS = [
@@ -28,6 +28,8 @@ const JSON_LD = {
 };
 
 const DIARIES = [
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976558", date: "Dec 21, 2026", title: "v1.0.4", note: "Fixed Co-Galaxy co-op issues (guests pay once for hired tugs, guest salvage lasers track the cursor smoothly, landing pad guide lights show for guests, and host sector visibility stays separate). Added fleet Turtle formation, preserved paid missiles on dock-rearmed ships, and allowed independent solo ships to bypass jump-gate queues via travel drive." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976560", date: "Dec 21, 2026", title: "BRAIN and Voice – AI companions who speak and make their own decisions", note: "Copy the invitation code from the game and paste it into a compatible MCP AI assistant (e.g., Claude). Assign permissions from immediate helper to running the company or acting as a faction CEO once you own an outpost. Companions speak proactively with voice options, gather floating containers, send ships for loot, and manage fleet and logistics without overriding manual helm control." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976477", date: "Dec 20, 2026", title: "Galaxy Unwritten 1.0.3", note: "Added multi-ship salvage orders (select multiple Gleaners/Packrat Reclaimers and right-click a wreck to assign the nearest first with overflow to nearby wrecks), multi-ship Automation window (Auto trade, Auto mining, Auto recycle Start/Stop for all selected ships), station ship safety settings (Bold ignores fights on the way at risk of destruction vs Careful default avoiding sectors with combat in the last 10 mins), trading standing gains up to +10 when selling to faction stations (automated ships included), and customizable autosave intervals." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976163", date: "Dec 20, 2026", title: "Versions 1.0.0, 1.0.1 and 1.0.2", note: "Added cockpit view settings with an independent FOV slider (40°–120°) and live display scaling up to 175% for all 3 cockpit screens. Expanded GU Modder hardpoint tools with mirrored pair placement, hull edge/face snapping, double-click orbit, GLB/glTF empty marker import (GU_Turret_T1, GU_Gun_G1), plus custom PNG/JPEG ship textures, weapon bolt colors, and engine glow colors." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976037", date: "Dec 19, 2026", title: "Version 0.9.9", note: "Added an invert pitch camera toggle, courier gear delivery to crew stationed on other ships, patrol merit counting toward promotions, Y key to clear target, and rebindable SHIFT + 4 SETA time acceleration." },

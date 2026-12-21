@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-20";
+export const reviewedOn = "2026-12-21";
 
 export const guides = {
   "/": {
@@ -54,8 +54,10 @@ export const guides = {
   },
   "/patch-notes": {
     label: "Release & diaries",
-    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Patches v0.9.9–v1.0.3 (Dec 19–20, 2026) added multi-ship Automation & salvage, Bold vs Careful station trader safety, +10 trade standing, cockpit FOV (40°–120°) & 175% display scaling, GU Modder GLB/glTF markers & textures, and SHIFT + 4 SETA.",
+    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Dec 21, 2026 updates added v1.0.4 (Co-Galaxy guest fixes, Turtle fleet formation, dock-rearmed paid missiles, jump-gate bypass via travel drive) and BRAIN and Voice MCP AI companions. Earlier patches (v0.9.8–v1.0.3) added multi-ship Automation & salvage, Bold vs Careful trader safety, +10 trade standing, cockpit FOV/displays, GU Modder markers & textures, and SHIFT + 4 SETA.",
     sources: [
+      ["Patch v1.0.4 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976558"],
+      ["BRAIN and Voice announcement", "https://store.steampowered.com/news/app/5489350/view/204514440888976560"],
       ["Patch 1.0.3 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976477"],
       ["Versions 1.0.0–1.0.2 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976163"],
       ["Version 0.9.9 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976037"],
@@ -66,8 +68,10 @@ export const guides = {
   },
   "/multiplayer-coop": {
     label: "Multiplayer & co-op",
-    answer: "Developer Diary #08 announces two launch beta multiplayer modes: Co-Galaxy (up to 4 players in one shared sandbox with host-controlled AI takeover when someone logs off) and Onslaught (solo or up to 16 players co-op vs NPCs). Both modes support mods, and solo or Co-Galaxy hosts can invite experimental AI companions via the built-in MCP server with voice commands.",
+    answer: "Two launch beta multiplayer modes: Co-Galaxy (up to 4P shared sandbox with host AI takeover and v1.0.4 guest tug/laser/landing-light/visibility fixes) and Onslaught (solo or up to 16P co-op vs NPCs). BRAIN and Voice (Dec 21, 2026) adds MCP AI companions via in-game invitation code (helper, company, or faction CEO permissions) with proactive voice, loot gathering, and fleet logistics without overriding manual helm control.",
     sources: [
+      ["BRAIN and Voice announcement", "https://store.steampowered.com/news/app/5489350/view/204514440888976560"],
+      ["Patch v1.0.4 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976558"],
       ["Developer diary #08", "https://store.steampowered.com/news/app/5489350/view/204514440888975834"],
       ["Steam store page", "https://store.steampowered.com/app/5489350/"],
     ],
