@@ -87,6 +87,7 @@ export default function FactoriesTradingPage() {
 
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/brain-ai-companions">BRAIN &amp; Voice AI</Link>
         <Link className="underline underline-offset-2" href="/enlist-admiral">Enlist mode</Link>
         <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>
       </nav>

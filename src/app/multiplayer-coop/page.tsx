@@ -210,6 +210,13 @@ export default function MultiplayerCoopPage() {
         >
           GU Modder &amp; MCP ModKit
         </Link>
+        <Link
+          href="/brain-ai-companions"
+          className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          BRAIN &amp; Voice AI Guide
+        </Link>
       </div>
 
       <GuideFaq questions={JSON_LD.mainEntity} />

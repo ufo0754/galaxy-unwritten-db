@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-21";
+export const reviewedOn = "2026-12-22";
 
 export const guides = {
   "/": {
@@ -91,6 +91,15 @@ export const guides = {
     sources: [
       ["Developer diary #06", "https://store.steampowered.com/news/app/5489350/view/684147707010351322"],
       ["Developer diary #02", "https://store.steampowered.com/news/app/5489350/view/703286737531569020"],
+    ],
+  },
+  "/brain-ai-companions": {
+    label: "BRAIN & Voice AI",
+    answer: "Copy the in-game invitation code into a compatible MCP AI assistant to enable up to 8 AI companions with Helper, Company, or Faction CEO permissions, proactive voice replies, and v1.0.4 autonomous loot gathering—paired with v1.0.3 multi-ship Gleaner/Packrat Reclaimer salvage and bulk Auto Trade/Mining/Recycle orders.",
+    sources: [
+      ["BRAIN and Voice announcement", "https://store.steampowered.com/news/app/5489350/view/204514440888976560"],
+      ["Patch v1.0.4 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976558"],
+      ["Patch 1.0.3 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976477"],
     ],
   },
 } as const;

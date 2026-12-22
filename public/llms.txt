@@ -14,6 +14,7 @@
 - [Multiplayer & co-op](https://www.galaxyunwrittendb.com/multiplayer-coop): Co-Galaxy (4P shared sandbox with AI takeover + v1.0.4 guest tug, salvage laser, landing light & host visibility fixes), Onslaught (solo or 16P co-op vs NPCs), multiplayer mods, and BRAIN and Voice MCP AI companions (in-game invitation code, helper/company/faction CEO permissions, proactive voice & autonomous fleet/logistics without overriding manual helm control).
 - [Roadmap & FAQ](https://www.galaxyunwrittendb.com/roadmap-faq): Answers on single-player plus two launch beta multiplayer modes (Co-Galaxy & Onslaught), Early Access scope, DLC #1 planned for March 2027 (DLC #2 date TBA), and stretch goals from official developer updates.
 - [Boarding & crew](https://www.galaxyunwrittendb.com/boarding-crew): Room-to-room ship boarding mechanics, Dev Diary #06 prisoner-to-captain recruitment workflow, and Planetary Skyhooks for orbital logistics.
+- [BRAIN & Voice AI companions](https://www.galaxyunwrittendb.com/brain-ai-companions): MCP invitation-code setup for up to 8 AI companions, Helper/Company/Faction CEO permissions, v1.0.4 proactive voice & autonomous loot pickup, plus v1.0.3 multi-ship Gleaner/Packrat Reclaimer salvage and bulk Auto Trade/Mining/Recycle automation.
 
 ## Sources and corrections
 
