@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   description:
     "Compare five Galaxy Unwritten career paths and faction ships. Find your first fighter, plan trading runs and learn GU Modder with links to developer diaries.",
   email: "hello@galaxyunwrittendb.com",
-  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID ?? "",
+  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID || "zxmfwv9o9x",
   sameAs: (process.env.NEXT_PUBLIC_SAME_AS ?? "")
     .split(",")
     .map((u) => u.trim())

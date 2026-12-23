@@ -69,7 +69,7 @@ export default function HomePage() {
       <section className="mission">
         <strong>Flight deck</strong>
         <h1>Galaxy Unwritten DB.</h1>
-        <p>Pick a career and keep your first flights on track.</p>
+        <p>Choose a career, see your starting ship and check off your first missions.</p>
       </section>
 
 

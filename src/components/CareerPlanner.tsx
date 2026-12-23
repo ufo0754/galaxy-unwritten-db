@@ -1,5 +1,7 @@
 "use client";
 
+import { trackGoal } from "./AnalyticsEvents";
+
 import { useEffect, useState } from "react";
 import { Compass, Shield } from "lucide-react";
 
@@ -112,6 +114,7 @@ export function CareerPlanner() {
   }, []);
   function toggle(key: string) {
     const next = done.includes(key) ? done.filter((x) => x !== key) : [...done, key];
+    if (!done.includes(key)) trackGoal("career_step_completed");
     setDone(next);
     try {
       localStorage.setItem("gu_routes_v1", JSON.stringify(next));
@@ -147,7 +150,7 @@ export function CareerPlanner() {
           <div className="pairs">
             <label>
               Focus
-              <select value={goal} onChange={(e) => setGoal(e.target.value)}>
+              <select value={goal} data-track="career_focus" onChange={(e) => setGoal(e.target.value)}>
                 {["Explore", "Industry", "Trade"].map((x) => (
                   <option key={x}>{x}</option>
                 ))}
@@ -155,26 +158,26 @@ export function CareerPlanner() {
             </label>
             <label>
               Exploration risk
-              <select value={risk ? "yes" : "no"} onChange={(e) => setRisk(e.target.value === "yes")}>
+              <select value={risk ? "yes" : "no"} data-track="risk" onChange={(e) => setRisk(e.target.value === "yes")}>
                 <option value="no">Low</option>
                 <option value="yes">High</option>
               </select>
             </label>
             <label>
               Priority
-              <select value={team ? "yes" : "no"} onChange={(e) => setTeam(e.target.value === "yes")}>
+              <select value={team ? "yes" : "no"} data-track="priority" onChange={(e) => setTeam(e.target.value === "yes")}>
                 <option value="no">Independent</option>
                 <option value="yes">Military service</option>
               </select>
             </label>
           </div>
-          <button type="button" onClick={() => setRoleId(suggestion)}>
+          <button type="button" data-track="try_career" onClick={() => setRoleId(suggestion)}>
             Try {ROLES.find((r) => r.id === suggestion)?.label}
           </button>
         </details>
         <button
           type="button"
-          onClick={async () => {
+          data-track="copy_route" onClick={async () => {
             try {
               await navigator.clipboard.writeText(location.origin + path);
               setShare(path);
@@ -228,7 +231,7 @@ export function CareerPlanner() {
               <button
                 key={r.id}
                 type="button"
-                onClick={() => setRoleId(r.id)}
+                data-track="career" onClick={() => setRoleId(r.id)}
                 className="rounded-xl border px-3 py-2 text-xs font-semibold transition"
                 style={{
                   backgroundColor: active ? "#38bdf8" : "var(--ap-recessed)",
@@ -258,7 +261,7 @@ export function CareerPlanner() {
               <button
                 key={f.id}
                 type="button"
-                onClick={() => setFactionId(f.id)}
+                data-track="faction" onClick={() => setFactionId(f.id)}
                 className="rounded-xl border px-3 py-2 text-xs font-semibold transition"
                 style={{
                   backgroundColor: active ? "#30d158" : "var(--ap-recessed)",
@@ -305,7 +308,7 @@ export function CareerPlanner() {
                 <input
                   type="checkbox"
                   checked={done.includes(route + s)}
-                  onChange={() => toggle(route + s)}
+                  data-track="route_step" onChange={() => toggle(route + s)}
                 />
                 {s}
               </label>
