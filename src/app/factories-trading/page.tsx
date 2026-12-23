@@ -20,6 +20,10 @@ const FAQS = [
     a: "Turn off Travel Drive before trying to mine. If Travel Drive is still engaged, mining lasers will not respond.",
   },
   {
+    q: "Why can't I place an extractor or gas collector after Patch v1.0.5?",
+    a: "Patch v1.0.5 requires extractors and gas collectors to be built directly on a free raw deposit inside a sector you own. Click an open deposit to lay out the station. Note that each extractor now yields half as much as before, and congested stations automatically add extra Fighter Docks (your own stations ask you first).",
+  },
+  {
     q: "What is the difference between Bold and Careful station trader safety (v1.0.3)?",
     a: "Careful (the default) routes station ships around sectors that have seen combat in the last 10 minutes. Bold ignores fights along the route for faster deliveries, accepting the risk of ship destruction.",
   },
@@ -64,6 +68,8 @@ export default function FactoriesTradingPage() {
             <li>• <strong style={{ color: "var(--ap-text)" }}>Beginner Mining Fix:</strong> If your mining lasers do not respond, turn off <strong style={{ color: "var(--ap-text)" }}>Travel Drive</strong> first.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Multi-Ship Automation &amp; Salvage (v1.0.3):</strong> Select multiple ships to Start/Stop Auto trade, Auto mining, or Auto recycle together in the Automation window, or select multiple Gleaners/Packrat Reclaimers and right-click a wreck to assign the nearest first with overflow to nearby wrecks.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Station Ship Safety &amp; Standing (v1.0.3):</strong> Set station ships to <strong style={{ color: "var(--ap-text)" }}>Careful</strong> (default, avoids sectors with combat in the last 10 mins) or <strong style={{ color: "var(--ap-text)" }}>Bold</strong> (ignores fights on the way, risk of destruction). Selling to faction stations raises standing up to <strong style={{ color: "var(--ap-text)" }}>+10</strong>, including automated ships.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Raw Deposit &amp; Dock Overhaul (v1.0.5):</strong> Extractors and gas collectors can only be built on a deposit in a sector you own (click a free deposit to lay out the station), and each extractor yields half as much as before. Factories supplied by miners have 2–4 Fighter Docks in new galaxies, and crowded stations add extra docks (yours ask first).</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Station Module Removal (v1.0.6):</strong> Any station module can be removed together with everything attached to it, and finished modules refund most of their materials.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Station Industry:</strong> Link modular station structures into factories that refine mined ore and supply your expanding faction territory.</li>
           </ul>
         </section>
@@ -87,6 +93,7 @@ export default function FactoriesTradingPage() {
 
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/pirates-smugglers-scanner">Pirates, smugglers &amp; scanner</Link>
         <Link className="underline underline-offset-2" href="/brain-ai-companions">BRAIN &amp; Voice AI</Link>
         <Link className="underline underline-offset-2" href="/enlist-admiral">Enlist mode</Link>
         <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>

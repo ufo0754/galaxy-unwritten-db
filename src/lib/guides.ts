@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-22";
+export const reviewedOn = "2026-12-23";
 
 export const guides = {
   "/": {
@@ -27,8 +27,10 @@ export const guides = {
   },
   "/factories-trading": {
     label: "Factories & trading",
-    answer: "Buy a Trading License early so stations buy your hauled ore and show sector-wide prices, and turn off Travel Drive if mining lasers do not respond. Patch 1.0.3 adds multi-ship Automation (Auto trade/mining/recycle), Bold vs Careful station ship safety, and trade standing gains up to +10.",
+    answer: "Buy a Trading License early so stations buy your hauled ore and show sector-wide prices, and turn off Travel Drive if mining lasers do not respond. Patch v1.0.5 limits extractors and gas collectors to deposits in sectors you own and halves per-extractor yield while adding docks to crowded stations; v1.0.6 lets you remove any station module with most materials refunded. Patch 1.0.3 adds multi-ship Automation, Bold vs Careful station ship safety, and trade standing gains up to +10.",
     sources: [
+      ["GALAXY UNWRITTEN 1.0.6", "https://store.steampowered.com/news/app/5489350/view/204514440888977499"],
+      ["Patch v1.0.5 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888977384"],
       ["Patch 1.0.3 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976477"],
       ["Developer diary #04", "https://store.steampowered.com/news/app/5489350/view/699909759597283167"],
       ["Developer diary #02", "https://store.steampowered.com/news/app/5489350/view/703286737531569020"],
@@ -54,8 +56,10 @@ export const guides = {
   },
   "/patch-notes": {
     label: "Release & diaries",
-    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Dec 21, 2026 updates added v1.0.4 (Co-Galaxy guest fixes, Turtle fleet formation, dock-rearmed paid missiles, jump-gate bypass via travel drive) and BRAIN and Voice MCP AI companions. Earlier patches (v0.9.8–v1.0.3) added multi-ship Automation & salvage, Bold vs Careful trader safety, +10 trade standing, cockpit FOV/displays, GU Modder markers & textures, and SHIFT + 4 SETA.",
+    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Dec 23, 2026 updates added v1.0.6 (pirate clan headquarters, smugglers, Shift+2 20 km ship scanner, station module removal with material refunds, friendly-fire standing protection, full Rift Brood/Axiom crews, 16 GB RAM load fix) and v1.0.5 (wing-style Follow/Protect gate jumps, capital ship station docking, raw deposit sector ownership & halved extractor yield). Earlier Dec 19–21 patches added v1.0.4, BRAIN & Voice AI companions, v1.0.3, v1.0.0–1.0.2, v0.9.9, and v0.9.8.",
     sources: [
+      ["GALAXY UNWRITTEN 1.0.6", "https://store.steampowered.com/news/app/5489350/view/204514440888977499"],
+      ["Patch v1.0.5 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888977384"],
       ["Patch v1.0.4 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976558"],
       ["BRAIN and Voice announcement", "https://store.steampowered.com/news/app/5489350/view/204514440888976560"],
       ["Patch 1.0.3 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976477"],
@@ -100,6 +104,14 @@ export const guides = {
       ["BRAIN and Voice announcement", "https://store.steampowered.com/news/app/5489350/view/204514440888976560"],
       ["Patch v1.0.4 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976558"],
       ["Patch 1.0.3 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976477"],
+    ],
+  },
+  "/pirates-smugglers-scanner": {
+    label: "Pirates, smugglers & scanner",
+    answer: "Patch v1.0.6 gives every pirate clan a wreck-built headquarters (up to 9 stations, heavy guns, two docks, shipyard, fence, and mission board), adds false-flag smuggler freighters, and introduces the Shift + 2 ship scanner (20 km range) to inspect pilot, outfit, damage, and hold and expose smugglers for rewards.",
+    sources: [
+      ["GALAXY UNWRITTEN 1.0.6", "https://store.steampowered.com/news/app/5489350/view/204514440888977499"],
+      ["Patch v1.0.5 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888977384"],
     ],
   },
 } as const;

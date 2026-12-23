@@ -5,9 +5,9 @@ import { pageMetadata } from "@/lib/page-metadata";
 import { ExternalLink } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes", {
-  title: "Galaxy Unwritten Patch Notes (v1.0.4, BRAIN & Voice, v1.0.3, v1.0.0–1.0.2) & Dev Diaries",
+  title: "Galaxy Unwritten Patch Notes (v1.0.6, v1.0.5, v1.0.4, BRAIN & Voice, v1.0.3) & Dev Diaries",
   description:
-    "Track official Galaxy Unwritten (Steam App 5489350) patches: v1.0.4 (Co-Galaxy co-op fixes, Turtle formation, jump-gate bypass), BRAIN and Voice MCP AI companions, v1.0.3 (multi-ship Automation & salvage, Bold/Careful safety), v1.0.0–1.0.2, v0.9.9, and v0.9.8.",
+    "Track official Galaxy Unwritten (Steam App 5489350) patches: v1.0.6 (pirate clan headquarters, smugglers, Shift+2 20 km ship scanner, station deconstruction refunds), v1.0.5 (flying/docking & raw deposit mining overhaul), v1.0.4, BRAIN and Voice, v1.0.3, v1.0.0–1.0.2, v0.9.9, and v0.9.8.",
 });
 
 const FAQS = [
@@ -28,6 +28,8 @@ const JSON_LD = {
 };
 
 const DIARIES = [
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888977499", date: "Dec 23, 2026", title: "GALAXY UNWRITTEN 1.0.6", note: "Every pirate clan now has a wreck-built headquarters (heavy guns, two docks, shipyard, fence, mission board), builds up to 9 stations (was 4), and sends false-flag smuggler freighters. Added Shift + 2 ship scanner (up to 20 km range) to inspect pilot, outfit, damage, and hold and expose smugglers for rewards. Any station module can now be removed with attached parts and most materials refunded. Stray friendly-fire hits no longer cost standing unless you disable/destroy the ship. Large Rift Brood and Axiom ships carry full crews when boarded. Includes escort/docking clearance fixes, reduced 16 GB RAM load spikes, AMD frame-gen on-demand loading, ray-tracing crash auto-disable, and Co-Galaxy guest landing fixes. Existing saves keep working." },
+  { source: "https://store.steampowered.com/news/app/5489350/view/204514440888977384", date: "Dec 23, 2026", title: "Patch v1.0.5", note: "Major flight, docking, and economy overhaul (existing saves keep working). Follow/Protect now fly in wing formation and jump through gates together; capital ships visibly fly to station connectors instead of vanishing. Raw deposit overhaul: extractors and gas collectors can only be built on deposits in sectors you own, and extractor yield is halved. Congested stations build extra docks (your own ask first), factions use fewer/bigger miners and react to shortages, tactical map shows stations, pilot swaps are searchable, teleport/item transfers work with docked ships, menus stay open through jump gates, AI companions can swap/repair modules, and Phantan repairs twice as fast as a Repair Drone." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976558", date: "Dec 21, 2026", title: "v1.0.4", note: "Fixed Co-Galaxy co-op issues (guests pay once for hired tugs, guest salvage lasers track the cursor smoothly, landing pad guide lights show for guests, and host sector visibility stays separate). Added fleet Turtle formation, preserved paid missiles on dock-rearmed ships, and allowed independent solo ships to bypass jump-gate queues via travel drive." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976560", date: "Dec 21, 2026", title: "BRAIN and Voice – AI companions who speak and make their own decisions", note: "Copy the invitation code from the game and paste it into a compatible MCP AI assistant (e.g., Claude). Assign permissions from immediate helper to running the company or acting as a faction CEO once you own an outpost. Companions speak proactively with voice options, gather floating containers, send ships for loot, and manage fleet and logistics without overriding manual helm control." },
   { source: "https://store.steampowered.com/news/app/5489350/view/204514440888976477", date: "Dec 20, 2026", title: "Galaxy Unwritten 1.0.3", note: "Added multi-ship salvage orders (select multiple Gleaners/Packrat Reclaimers and right-click a wreck to assign the nearest first with overflow to nearby wrecks), multi-ship Automation window (Auto trade, Auto mining, Auto recycle Start/Stop for all selected ships), station ship safety settings (Bold ignores fights on the way at risk of destruction vs Careful default avoiding sectors with combat in the last 10 mins), trading standing gains up to +10 when selling to faction stations (automated ships included), and customizable autosave intervals." },
@@ -82,6 +84,7 @@ export default function PatchNotesPage() {
 
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/pirates-smugglers-scanner">Pirates, smugglers &amp; scanner</Link>
         <Link className="underline underline-offset-2" href="/multiplayer-coop">Multiplayer &amp; co-op</Link>
         <Link className="underline underline-offset-2" href="/factions-ships">Factions & ships</Link>
         <Link className="underline underline-offset-2" href="/enlist-admiral">Enlist mode</Link>
