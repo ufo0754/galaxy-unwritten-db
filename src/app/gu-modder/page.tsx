@@ -20,6 +20,10 @@ const FAQS = [
     a: "You can pre-place named empty nodes such as GU_Turret_T1 and GU_Gun_G1 inside your 3D software before exporting to .glb/.gltf. GU Modder reads those empty markers on import so weapon and turret hardpoints populate automatically.",
   },
   {
+    q: "How does Steam Workshop mod loading work, and why can keyboard or mouse focus lock up?",
+    a: "Subscribing to custom ships, station modules, turret packs, liveries, or faction arsenal overhauls on Steam Workshop auto-loads them into Galaxy Unwritten without manual file copying. If keyboard or mouse focus stops responding after switching between active piloting and menu or cursor overlays, toggle back out of the active UI overlay or press Escape to clear the stuck input state.",
+  },
+  {
     q: "How can I check a new ship before adding more equipment?",
     a: "Inspect engine trails from behind, switch to cockpit view (now with an independent 40°–120° FOV slider and up to 175% display zoom) and test how a wing separates. For a curved stern, try several smaller engine effects along the curve.",
   },
@@ -56,6 +60,16 @@ export default function GuModderPage() {
           <li>• <strong style={{ color: "var(--ap-text)" }}>GLB/glTF Empty Marker Import (v1.0.0–1.0.2):</strong> Author empty markers like <code>GU_Turret_T1</code> and <code>GU_Gun_G1</code> in Blender or your 3D editor so GU Modder imports hardpoints automatically.</li>
           <li>• <strong style={{ color: "var(--ap-text)" }}>Custom Textures &amp; Glow Colors (v1.0.0–1.0.2):</strong> Apply custom PNG/JPEG ship hull textures and tune custom weapon bolt and engine glow colors.</li>
           <li>• <strong style={{ color: "var(--ap-text)" }}>Automatic Damage Zones &amp; Sandbox Scope:</strong> Generate breakable ship sections (such as detachable wings) without scripting, and edit station modules, equipment stats, faction traits, and galaxy generation rules.</li>
+        </ul>
+      </section>
+
+      <section className="rounded-[22px] border p-6 space-y-2.5" style={cardStyle}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+          Steam Workshop Auto-Load &amp; Control Focus Tips
+        </h2>
+        <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>Steam Workshop Subscriptions:</strong> Community-made ships, station modules, 3D turrets, liveries, and faction arsenal data mods subscribe through Steam Workshop and <strong style={{ color: "var(--ap-text)" }}>auto-load on launch</strong> without manually copying files.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>Piloting vs. Menu Focus Lock:</strong> Players occasionally report keyboard or mouse input feeling locked when switching quickly between ship helm control and cursor/menu overlays. Close the active overlay with <code>Esc</code> or toggle the cursor mode once to restore helm responsiveness before rebinding keys.</li>
         </ul>
       </section>
 

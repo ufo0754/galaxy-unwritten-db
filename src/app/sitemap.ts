@@ -6,10 +6,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Update dates only when the page content or tool changes materially.
   return [
     { url: `${base}/`, lastModified: "2026-12-23", changeFrequency: "daily", priority: 1.0 },
-    { url: `${base}/factions-ships`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.95 },
+    { url: `${base}/factions-ships`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/enlist-admiral`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/factories-trading`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.95 },
-    { url: `${base}/gu-modder`, lastModified: "2026-12-20", changeFrequency: "weekly", priority: 0.9 },
+    { url: `${base}/gu-modder`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/system-requirements`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/patch-notes`, lastModified: "2026-12-27", changeFrequency: "daily", priority: 0.9 },
     { url: `${base}/pirates-smugglers-scanner`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.95 },
