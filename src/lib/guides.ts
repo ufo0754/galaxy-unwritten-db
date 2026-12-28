@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-23";
+export const reviewedOn = "2026-12-28";
 
 export const guides = {
   "/": {
@@ -56,8 +56,10 @@ export const guides = {
   },
   "/patch-notes": {
     label: "Release & diaries",
-    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). Dec 23, 2026 updates added v1.0.6 (pirate clan headquarters, smugglers, Shift+2 20 km ship scanner, station module removal with material refunds, friendly-fire standing protection, full Rift Brood/Axiom crews, 16 GB RAM load fix) and v1.0.5 (wing-style Follow/Protect gate jumps, capital ship station docking, raw deposit sector ownership & halved extractor yield). Earlier Dec 19–21 patches added v1.0.4, BRAIN & Voice AI companions, v1.0.3, v1.0.0–1.0.2, v0.9.9, and v0.9.8.",
+    answer: "Galaxy Unwritten is live on Steam Early Access ($19.99). The latest major patch is v1.0.8 (Dec 25, 2026), shrinking long-game saves to ~1/4 size (34-hr save 155 MB → 42 MB), persisting Shared Galaxies station assignments for host and guests, adding a steady-camera option and 60 FPS main-menu cap, and fixing courier/memory/mod issues. Developer Diary #10 (Dec 24, 2026) previews dynamic NPCs and the experimental Story Master AI storyteller. Earlier updates added v1.0.6 (pirate headquarters, smugglers, Shift+2 scanner), v1.0.5 (raw deposits & wing jumps), v1.0.4, BRAIN & Voice AI companions, and v0.9.8–v1.0.3.",
     sources: [
+      ["GALAXY UNWRITTEN 1.0.8 patch", "https://store.steampowered.com/news/app/5489350/view/204514440888977790"],
+      ["Developer diary #10", "https://store.steampowered.com/news/app/5489350/view/204514440888977751"],
       ["GALAXY UNWRITTEN 1.0.6", "https://store.steampowered.com/news/app/5489350/view/204514440888977499"],
       ["Patch v1.0.5 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888977384"],
       ["Patch v1.0.4 notes", "https://store.steampowered.com/news/app/5489350/view/204514440888976558"],
